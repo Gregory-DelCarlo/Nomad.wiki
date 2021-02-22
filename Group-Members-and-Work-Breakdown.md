@@ -6,7 +6,7 @@ Ethan Del Carlo, Trevor Smith, Kenny Zeng, Jeffrey Bogart
 + Build React skeleton
 + Setup MongoDB
 + Begin building User Auth
-+ Building User model
++ Build User model
 
 ## Day 2
 
