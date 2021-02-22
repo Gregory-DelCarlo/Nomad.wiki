@@ -20,7 +20,7 @@
    * Users can add info about the trip to their plan
    * Users can view past trips planned
 
-5. Fill your bag/calendar and past hikes(2 days, 02-26-2021)
+5. Fill your bag/calendar and past hikes
    * Users can add supplies and tools to their bag
    * Tracks the weights of items
    * Add to your trip
